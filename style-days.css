@@ -13,8 +13,8 @@ img {
 
 div {
     width: 90%;
-    min-width: 150px;
-    max-width: 580px;
+    min-width: 100%;
+    max-width: 100%;
     background-color: rgb(98, 98, 245);
     border: solid black 5px;
     text-align: center;
